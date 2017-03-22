@@ -1,1 +1,0 @@
-Pic of Freedom
