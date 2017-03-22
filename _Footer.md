@@ -1,1 +1,1 @@
-Team Member: Randy Finger, Aaron Green, Michelle Lokey, David O'Connor, Donna Walker 
+Team Members: Randy Finger, Aaron Green, Michelle Lokey, David O'Connor, Donna Walker 
